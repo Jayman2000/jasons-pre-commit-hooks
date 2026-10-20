@@ -1,6 +1,10 @@
 # SPDX-License-Identifier: CC0-1.0
 # SPDX-FileCopyrightText: 2026 Jason Yundt <jason@jasonyundt.email>
 
+[dependencies]
+duct = "1.1.2"
+tempfile = "3.27.0"
+
 [dependencies.cargo]
 # This next part makes it so that Cargo avoids using external
 # dependencies. This is useful because pre-commit only guarantees that a
@@ -13,6 +17,11 @@ features = [
     "vendored-openssl"
 ]
 version = "0.98.0"
+
+[dependencies.cargo-edit]
+artifact = "bin:cargo-upgrade"
+features = ["upgrade"]
+version = "0.13.13"
 
 [dependencies.clap]
 features = ["derive"]

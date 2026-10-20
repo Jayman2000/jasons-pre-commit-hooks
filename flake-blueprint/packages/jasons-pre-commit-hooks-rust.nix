@@ -21,12 +21,13 @@ pkgs.rustPlatform.buildRustPackage (
       pkgs.lib.fileset.toSource {
         inherit root;
         fileset = pkgs.lib.fileset.unions [
+          (root + /.cargo)
           (root + /Cargo.toml)
           (root + /Cargo.lock)
           (root + /src)
         ];
       };
-    cargoHash = "sha256-d8Ab9fl+XkbgYeGgUkZz+VtusHupzvGAud0wvTIV8NM=";
+    cargoHash = "sha256-QxYN9+cdjQsCeEuN5s6wjX1gaA+eIRa/C+NrUx00L7U=";
 
     nativeBuildInputs = [ pkgs.perl ];
   }
