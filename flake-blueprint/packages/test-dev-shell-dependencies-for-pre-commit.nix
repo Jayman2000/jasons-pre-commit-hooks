@@ -141,6 +141,11 @@ let
     testScript = ''
       main.wait_for_unit("test-dev-shell-pre-commit-dependencies.service", None, 2 * 60 * 60)
     '';
+    meta.platforms = [
+      {
+        system = "x86_64-linux";
+      }
+    ];
   };
   nixosIntegrationTest = pkgs.testers.runNixOSTest nixosIntegrationTestModule;
 in
