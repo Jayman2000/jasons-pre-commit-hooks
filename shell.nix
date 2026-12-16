@@ -9,5 +9,8 @@ let
 in
 pkgs.mkShell {
   name = "shell-for-working-on-jpch-cargo-config-toml-bug-reproduction";
-  packages = [ pkgs.rustup ];
+  packages = [
+    pkgs.pre-commit
+    pkgs.rustup
+  ];
 }

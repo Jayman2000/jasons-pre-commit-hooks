@@ -1,0 +1,8 @@
+%YAML 1.2
+---
+repos:
+    -
+        repo: https://github.com/Jayman2000/jasons-pre-commit-hooks
+        rev: dd4bbac03ffb65807aafb988521140b580b57796
+        hooks:
+            - id: check-if-rust-edition-is-old
