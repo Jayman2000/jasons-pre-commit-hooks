@@ -1,3 +1,12 @@
 [package]
 name = "jpch-cargo-config-toml-bug-reproduction"
 edition = "2024"
+
+[dependencies.cargo]
+version = "*"
+artifact = "bin"
+default-features = false
+features = [
+    "all-static",
+    "http-transport-reqwest"
+]
