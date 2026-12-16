@@ -1,0 +1,3 @@
+[package]
+name = "jpch-cargo-config-toml-bug-reproduction"
+edition = "2024"
