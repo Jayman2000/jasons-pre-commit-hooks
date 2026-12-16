@@ -118,7 +118,7 @@ repos:
     -
         # yamllint disable-line rule:line-length
         repo: &lfpch_url https://github.com/macisamuele/language-formatters-pre-commit-hooks
-        rev: v2.16.0
+        rev: v2.17.0
         hooks:
             -
                 id: pretty-format-ini
