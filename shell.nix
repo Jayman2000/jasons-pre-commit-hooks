@@ -9,6 +9,7 @@ let
 in
 pkgs.mkShell {
   name = "shell-for-working-on-jpch-cargo-config-toml-bug-reproduction";
+  hardeningDisable = [ "fortify" ];
   packages = [
     pkgs.pre-commit
     pkgs.rustup
