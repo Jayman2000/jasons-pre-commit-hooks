@@ -11,7 +11,6 @@ pkgs.mkShell {
   name = "shell-for-working-on-jpch-cargo-config-toml-bug-reproduction";
   hardeningDisable = [ "fortify" ];
   packages = with pkgs; [
-    pre-commit
     python315
     rustup
   ];
