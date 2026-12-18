@@ -12,6 +12,18 @@ The format is based on
 [`./VERSIONING.md`](./VERSIONING.md) for information about this
 project’s version numbers.
 
+## [v0.9.1] — 2026-12-18
+
+### Fixed
+
+- Corrected copyright year range in standard EditorConfig.
+
+- Remove accidental duplicate quote from the standard EditorConfig’s
+comments.
+
+- Fix subject verb agreement in one of the standard EditorConfig’s
+comments.
+
 ## [v0.9.0] — 2026-09-28
 
 ### Added
@@ -270,6 +282,7 @@ version numbering scheme. That’s why its version number is so weird.
 <!--
 editorconfig-checker-disable
 -->
+[v0.9.1]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.9.1
 [v0.9.0]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.9.0
 [v0.8.0]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.8.0
 [v0.7.1]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.7.1
