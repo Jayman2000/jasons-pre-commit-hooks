@@ -91,7 +91,7 @@ fn has_at_least_one_problem(
 }
 
 fn main() -> ExitCode {
-    let global_context = match GlobalContext::default() {
+    let mut global_context = match GlobalContext::default() {
         Ok(global_context) => global_context,
         Err(error) => {
             eprintln!(
@@ -102,6 +102,18 @@ fn main() -> ExitCode {
         }
     };
     let mut any_problems = false;
+    let _ = global_context.reload_cwd().inspect_err(|error| {
+        eprintln!(
+            "ERROR: Failed to reload a Cargo GlobalContext. As a \
+            result, you might not be able to access unstable Cargo \
+            features even if you’re using a nightly Rust toolchain \
+            and have one or more unstable features enabled in a Cargo \
+            manifest file (example: Cargo.toml) or a Cargo \
+            configuration file (example: .cargo/config.toml). Full \
+            error: {error:#?}"
+        );
+        any_problems = true;
+    });
     for path in paths() {
         any_problems = has_at_least_one_problem(&global_context, &path)
             || any_problems
