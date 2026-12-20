@@ -1,9 +1,9 @@
 let
   # This is the tip of nixos-26.11 at the moment.
-  nixpkgsCommit = "1a164748c5d5451df848db85587cb879247d700a";
+  nixpkgsCommit = "1fbe61b5b2777efca71359c92e61e1a638760997";
   nixpkgsDirectory = builtins.fetchTarball {
     url = "https://github.com/NixOS/nixpkgs/archive/${nixpkgsCommit}.tar.gz";
-    sha256 = "1h3shra99b1ncy6byn5sfz7i3rp6qm346rymrf7g7z3iv1g0vds8";
+    sha256 = "0vv3cwqzms32d2qhqdjp9dk935w166qyd1fs3hi7y74p761654dw";
   };
   pkgs = import nixpkgsDirectory { };
 in

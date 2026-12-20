@@ -7,5 +7,10 @@ duct = "*"
 tempfile = "*"
 
 [dependencies.uv]
-version = "*"
+# TODO: If a stable version of Uv gets released that doesn’t have this
+# bug [1], then change the version constraint so that it’s greater than
+# or equal to *version with the fix*.
+#
+# [1]: <https://github.com/astral-sh/uv/issues/24171>
+version = "<0.14"
 artifact = "bin"
