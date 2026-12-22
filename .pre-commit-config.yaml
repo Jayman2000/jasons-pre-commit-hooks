@@ -3,6 +3,6 @@
 repos:
     -
         repo: https://github.com/Jayman2000/jasons-pre-commit-hooks
-        rev: cfb08565d9ce966d15e509c234507ee681e42fc0
+        rev: 4d62972edc55a421fa343c528b55751c91c96843
         hooks:
             - id: check-if-rust-edition-is-old
