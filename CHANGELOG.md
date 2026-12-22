@@ -12,6 +12,17 @@ The format is based on
 [`./VERSIONING.md`](./VERSIONING.md) for information about this
 project’s version numbers.
 
+## [v0.9.2] — 2026-12-22
+
+### Fixed
+
+- Stop the `check-if-rust-edition-is-old` from failing for projects that
+enable `bindeps` using [`.cargo/config.toml`].
+
+<!-- editorconfig-checker-disable -->
+[`.cargo/config.toml`]: https://doc.rust-lang.org/cargo/reference/config.html#hierarchical-structure
+<!-- editorconfig-checker-enable -->
+
 ## [v0.9.1] — 2026-12-18
 
 ### Fixed
@@ -282,6 +293,7 @@ version numbering scheme. That’s why its version number is so weird.
 <!--
 editorconfig-checker-disable
 -->
+[v0.9.2]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.9.2
 [v0.9.1]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.9.1
 [v0.9.0]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.9.0
 [v0.8.0]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.8.0
