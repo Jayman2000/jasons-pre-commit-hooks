@@ -234,11 +234,21 @@ PCR_PRE_COMMIT_CARGO: Final = PreCommitRepoInfo(
 PCR_PRE_COMMIT_CARGO_UPDATE: Final = PreCommitRepoInfo(
     url='https://github.com/AndrejOrsula/pre-commit-cargo',
     hook_ids=('cargo-update',),
-    args=('--', '--breaking')
 )
-PCR_JPCH_FOR_CARGO_TOML_FILES: Final = PreCommitRepoInfo(
+PCR_JPCH_CIREIO: Final = PreCommitRepoInfo(
     url='https://github.com/Jayman2000/jasons-pre-commit-hooks',
     hook_ids=('check-if-rust-edition-is-old',)
+)
+PCR_JPCH_CARGO_UPGRADE: Final = PreCommitRepoInfo(
+    url='https://github.com/Jayman2000/jasons-pre-commit-hooks',
+    hook_ids=('cargo-upgrade',),
+    args=(
+        'upgrade',
+        '--incompatible',
+        'allow',
+        '--pinned',
+        'allow'
+    )
 )
 PCR_JPCH_GITIGNORE_GENERATOR: Final = PreCommitRepoInfo(
     url='https://github.com/Jayman2000/jasons-pre-commit-hooks',
@@ -266,7 +276,8 @@ PRE_COMMIT_REPOS_BY_PATH: Final = (
     (('**.gd',), PCR_GDLINT),
     (('Cargo.toml',), PCR_PRE_COMMIT_CARGO),
     (('Cargo.toml',), PCR_PRE_COMMIT_CARGO_UPDATE),
-    (('Cargo.toml',), PCR_JPCH_FOR_CARGO_TOML_FILES),
+    (('Cargo.toml',), PCR_JPCH_CIREIO),
+    (('Cargo.toml',), PCR_JPCH_CARGO_UPGRADE),
     (('Extra.gitignore',), PCR_JPCH_GITIGNORE_GENERATOR),
 )
 

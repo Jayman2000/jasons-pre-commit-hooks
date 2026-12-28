@@ -132,7 +132,13 @@ details.
 
         You should be able to figure out what the new version number
         should be by looking at the newly created “vTODO” section in the
-        changelog and by looking at [`VERSIONING.md`].
+        changelog and by looking at [`VERSIONING.md`]. You will also
+        need to compare this command’s output between the current and
+        previous versions:
+
+        ```bash
+        cargo run --bin shim-for-cargo-upgrade -- upgrade --help
+        ```
 
     1. Rename the `vTODO-release` branch to `v<version number>-release`
     by running this command:
