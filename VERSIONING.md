@@ -51,38 +51,22 @@ following must happen:
 
 2. A backport branch must exist. The name of the backport branch must be
 `v<version number>-backports`. The starting point for the branch must be
-a `post-v<version number>-release-tasks` merge commit that’s in the
-`main` branch.
+the `v<version number>` tag.
 
     For example, if you wanted to use version 0.7.1 as the starting
     point for a backport branch, then you could run this command in
     order to create the branch properly:
 
-    <!-- editorconfig-checker-disable -->
-
     ```bash
-    git switch --create v0.7.1-backports 7cc8a5d8bd4f9fbcc2e1bc12e83a2d9f5b78fb5d
+    git switch --create v0.7.1-backports v0.7.1
     ```
 
-    <!-- editorconfig-checker-enable -->
+3. After the backport branch is created, `pre-commit run --all` should
+be run and any pre-commit errors should be fixed. After that, the commit
+that changed the version number from 0.0.0 to something else should be
+reverted.
 
-    7cc8a5d8bd4f9fbcc2e1bc12e83a2d9f5b78fb5d is a commit from the `main`
-    branch. It’s a merge commit for the `post-v0.7.1-release-tasks`
-    backport branch:
-
-    ```console
-    $ git show 7cc8a5d8bd4f9fbcc2e1bc12e83a2d9f5b78fb5d
-    commit 7cc8a5d8bd4f9fbcc2e1bc12e83a2d9f5b78fb5d
-    Merge: adaa87e d88d719
-    Author: Jason Yundt <jason@jasonyundt.email>
-    Date:   Thu Jan 15 08:55:23 2026 -0500
-
-        Merge branch 'post-v0.7.1-release-tasks'
-
-    $
-    ```
-
-3. The commit that’s in the `main` branch must be cherry-picked using
+4. The commit that’s in the `main` branch must be cherry-picked using
 `git cherry-pick -x` and put into the `v<version number>-backports`
 branch.
 
