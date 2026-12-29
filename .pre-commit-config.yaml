@@ -115,6 +115,15 @@ repos:
                     - https://github.com/github/gitignore
                     - HEAD
                     - 3 months ago
+            -
+                id: cargo-upgrade
+                exclude: *default_excludes
+                args:
+                    - upgrade
+                    - --incompatible
+                    - allow
+                    - --pinned
+                    - allow
     -
         # yamllint disable-line rule:line-length
         repo: &lfpch_url https://github.com/macisamuele/language-formatters-pre-commit-hooks
