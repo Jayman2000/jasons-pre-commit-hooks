@@ -12,6 +12,23 @@ The format is based on
 [`./VERSIONING.md`](./VERSIONING.md) for information about this
 project’s version numbers.
 
+## [v0.10.0] — 2026-12-28
+
+### Added
+
+- Added a new `cargo-upgrade` pre-commit hook.
+
+### Changed
+
+- `repo-style-checker` now requires that the new `cargo-upgrade` hook is
+used if the repository contains a `Cargo.toml` file.
+
+- `repo-style-checker` no longer requires any command-line arguments are
+used with the `cargo-update` hook.
+
+- The base gitignore templates that `gitignore-generator` uses have been
+updated.
+
 ## [v0.9.2] — 2026-12-22
 
 ### Fixed
@@ -293,6 +310,7 @@ version numbering scheme. That’s why its version number is so weird.
 <!--
 editorconfig-checker-disable
 -->
+[v0.10.0]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.10.0
 [v0.9.2]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.9.2
 [v0.9.1]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.9.1
 [v0.9.0]: https://github.com/Jayman2000/jasons-pre-commit-hooks/releases/tag/v0.9.0
