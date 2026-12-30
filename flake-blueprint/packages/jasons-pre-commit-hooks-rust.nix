@@ -31,7 +31,7 @@ pkgs.rustPlatform.buildRustPackage (
           (root + /src)
         ];
       };
-    cargoHash = "sha256-QxYN9+cdjQsCeEuN5s6wjX1gaA+eIRa/C+NrUx00L7U=";
+    cargoHash = "sha256-9E3U7Y6koNju02wCEc5vAUwUbyIaz3g26mlk+KvQqZ0=";
 
     nativeBuildInputs = [ pkgs.perl ];
 
