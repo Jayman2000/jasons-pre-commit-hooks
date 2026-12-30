@@ -30,4 +30,5 @@ version = "4.6.7"
 [package]
 edition = "2024"
 name = "jasons-pre-commit-hooks-rust"
+rust-version = "1.95.0"
 version = "0.10.0"

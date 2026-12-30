@@ -1,6 +1,10 @@
 # SPDX-License-Identifier: CC0-1.0
 # SPDX-FileCopyrightText: 2025–2026 Jason Yundt <jason@jasonyundt.email>
-{ pname, pkgs }:
+{
+  inputs,
+  pname,
+  pkgs,
+}:
 pkgs.rustPlatform.buildRustPackage (
   finalAttrs:
   let
@@ -30,5 +34,10 @@ pkgs.rustPlatform.buildRustPackage (
     cargoHash = "sha256-QxYN9+cdjQsCeEuN5s6wjX1gaA+eIRa/C+NrUx00L7U=";
 
     nativeBuildInputs = [ pkgs.perl ];
+
+    passthru.tests.matchingMSRV = inputs.jasons-nix-flake-style-guide.lib.mkMatchingMSRVTest {
+      inherit pkgs;
+      packageThatsBeingTested = finalAttrs.finalPackage;
+    };
   }
 )
